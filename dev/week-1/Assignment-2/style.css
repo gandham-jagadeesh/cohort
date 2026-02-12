@@ -1,0 +1,104 @@
+body{
+    margin: 0;
+    padding: 0;
+}
+
+#contact-sales{
+    display: flex;
+    background-color: aqua;
+    height: 100vh;
+    width: 100%;
+    justify-content: space-between;
+}
+
+.sec1{
+    background-color: #1C1C1C;
+    width: 100%;
+    height: 100%;
+    color:white;
+    padding-left:25px;
+    padding-bottom:25px;
+}
+
+.sec2{
+    background-color: white;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+.items{
+    display: flex;
+    align-items: center;
+    margin:10px;
+}
+
+.items img{
+    padding-right :5px;
+}
+.review img{
+
+}
+.para{
+    color: grey;
+}
+
+.review{
+    display: flex;
+}
+
+.sales-form{
+    display: flex;
+    flex-direction: column;
+}
+
+.sales-form input{
+    height:20px;
+    width: 350px;
+    padding: 10px;
+    border: 1px solid gray;
+    border-radius: 8px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.indicators{
+    display: flex;
+    flex-direction: row;
+}
+
+.next-btn{
+    color:white;
+    background-color: gray;
+    padding: 10px;
+    border-radius: 15px;
+    width: 60px;
+    border: none;
+}
+
+.submit-section{
+    display: flex;
+    align-items: center;
+    width: 50%;
+    justify-content: space-between;
+}
+
+.indicators div{
+    height: 3px;
+    width:70px;
+    margin:3px;
+    padding-top:1px;
+    border: 4px;
+    background-color: black;
+    border-radius: 10px;
+}
+
+.indicators .indicator-2{
+    background-color: grey;
+} 
+
+.indicators .indicator-3{
+    background-color: grey;
+}
